@@ -1,0 +1,826 @@
+[
+  {
+    "side_menu_flag": "1",
+    "category": "飯メニュー",
+    "menu_list": [
+      {
+        "name": "炒飯",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/meshi_chahan_t_1.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "並盛",
+            "size_price": "490",
+            "default_flag": "1",
+            "menu_number": "15702"
+          },
+          {
+            "tax_rate": "8",
+            "size_name": "大盛",
+            "size_price": "650",
+            "default_flag": "0",
+            "menu_number": "15703"
+          }
+        ],
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "menu_flag": "1",
+        "id": "29587"
+      },
+      {
+        "name": "キムチ炒飯",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/chahan_kimuchi_210610.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "並盛",
+            "size_price": "590",
+            "default_flag": "1",
+            "menu_number": "15914"
+          },
+          {
+            "tax_rate": "8",
+            "size_name": "大盛",
+            "size_price": "780",
+            "default_flag": "0",
+            "menu_number": "15916"
+          }
+        ],
+        "menu_flag": "1",
+        "publish_date": "2021-06-10 10:00:00",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "id": "34275"
+      },
+      {
+        "name": "レタス炒飯",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/chahan_lettuce_210610.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "並盛",
+            "size_price": "540",
+            "default_flag": "1",
+            "menu_number": "15918"
+          },
+          {
+            "tax_rate": "8",
+            "size_name": "大盛",
+            "size_price": "720",
+            "default_flag": "0",
+            "menu_number": "15920"
+          }
+        ],
+        "menu_flag": "1",
+        "publish_date": "2021-06-10 10:00:00",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "id": "34276"
+      },
+      {
+        "unpublish_date": "2021-10-13 22:30:00",
+        "name": "豚丼",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/don_buta_210719.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "390",
+            "default_flag": "1",
+            "menu_number": "15822"
+          }
+        ],
+        "menu_flag": "1",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "id": "35368"
+      },
+      {
+        "name": "生姜豚丼",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/don_shouga_buta_211013.jpg",
+        "size": [
+          {
+            "size_name": "ミニ",
+            "size_price": "270",
+            "default_flag": "0",
+            "menu_number": "16099"
+          },
+          {
+            "tax_rate": "8",
+            "size_name": "並盛",
+            "size_price": "390",
+            "default_flag": "1",
+            "menu_number": "16095"
+          },
+          {
+            "tax_rate": "8",
+            "size_name": "大盛",
+            "size_price": "540",
+            "default_flag": "0",
+            "menu_number": "16091"
+          }
+        ],
+        "menu_flag": "1",
+        "publish_date": "2021-10-14 10:00:00",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "id": "36734"
+      },
+      {
+        "name": "生姜豚丼＋生玉子",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/don_shouga_buta_tamago_211013.jpg",
+        "size": [
+          {
+            "size_name": "ミニ",
+            "size_price": "330",
+            "default_flag": "0",
+            "menu_number": "16101"
+          },
+          {
+            "tax_rate": "8",
+            "size_name": "並盛",
+            "size_price": "450",
+            "default_flag": "1",
+            "menu_number": "16097"
+          },
+          {
+            "tax_rate": "8",
+            "size_name": "大盛",
+            "size_price": "600",
+            "default_flag": "0",
+            "menu_number": "16093"
+          }
+        ],
+        "menu_flag": "1",
+        "publish_date": "2021-10-14 10:00:00",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "id": "36735"
+      },
+      {
+        "name": "唐揚げ丼",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/don_kara_210909.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "480",
+            "default_flag": "1",
+            "menu_number": "16022"
+          }
+        ],
+        "menu_flag": "1",
+        "publish_date": "2021-09-09 09:00:00",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "id": "36288"
+      },
+      {
+        "name": "ザーサイ炒飯",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/chahan_zasai_210916.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "並盛",
+            "size_price": "590",
+            "default_flag": "1",
+            "menu_number": "16044"
+          },
+          {
+            "tax_rate": "8",
+            "size_name": "大盛",
+            "size_price": "780",
+            "default_flag": "0",
+            "menu_number": "16047"
+          }
+        ],
+        "menu_flag": "1",
+        "publish_date": "2021-09-16 10:00:00",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "id": "36398"
+      },
+      {
+        "unpublish_date": "2021-09-08 09:00:00",
+        "name": "丼トリオ",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/don_torio.jpg",
+        "note": "炒飯・豚丼・唐揚げ丼",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "1000",
+            "default_flag": "1",
+            "menu_number": "15943"
+          }
+        ],
+        "menu_flag": "1",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "id": "35364",
+        "number_of_meals": "3"
+      }
+    ]
+  },
+  {
+    "side_menu_flag": "1",
+    "category": "定食メニュー",
+    "menu_list": [
+      {
+        "name": "生姜豚皿＆唐揚げ定食",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/tei_shougabuta_karaage_211013.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "670",
+            "default_flag": "1",
+            "menu_number": "16105"
+          }
+        ],
+        "menu_flag": "1",
+        "publish_date": "2021-10-14 10:00:00",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "id": "36736"
+      },
+      {
+        "name": "唐揚げ定食",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/tei_karaage_211012.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "set_menu": [
+              {
+                "name": "定食ライス大盛",
+                "reservation_unavailable_flag": "0",
+                "menu_number": "15710",
+                "image": "/matsuken_ch/menu/side_dai_200806.jpg",
+                "tax_rate": "8",
+                "id": "29591"
+              }
+            ],
+            "size_name": "",
+            "size_price": "730",
+            "default_flag": "1",
+            "menu_number": "16026"
+          }
+        ],
+        "menu_flag": "1",
+        "publish_date": "2021-09-09 09:00:00",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "id": "36290"
+      },
+      {
+        "name": "青椒肉絲定食",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/tei_chinjao_210717.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "set_menu": [
+              {
+                "name": "定食ライス大盛",
+                "reservation_unavailable_flag": "0",
+                "menu_number": "15710",
+                "image": "/matsuken_ch/menu/side_dai_200806.jpg",
+                "tax_rate": "8",
+                "id": "29591"
+              }
+            ],
+            "size_name": "",
+            "size_price": "730",
+            "default_flag": "1",
+            "menu_number": "15997"
+          }
+        ],
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "menu_flag": "1",
+        "id": "34776"
+      },
+      {
+        "name": "回鍋肉定食",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/tei_hoikoro_t.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "set_menu": [
+              {
+                "name": "定食ライス大盛",
+                "reservation_unavailable_flag": "0",
+                "menu_number": "15710",
+                "image": "/matsuken_ch/menu/side_dai_200806.jpg",
+                "tax_rate": "8",
+                "id": "29591"
+              }
+            ],
+            "size_name": "",
+            "size_price": "730",
+            "default_flag": "1",
+            "menu_number": "15991"
+          }
+        ],
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "menu_flag": "1",
+        "id": "29592"
+      },
+      {
+        "name": "レバニラ炒め定食",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/tei_rebanira_t_1.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "set_menu": [
+              {
+                "name": "定食ライス大盛",
+                "reservation_unavailable_flag": "0",
+                "menu_number": "15710",
+                "image": "/matsuken_ch/menu/side_dai_200806.jpg",
+                "tax_rate": "8",
+                "id": "29591"
+              }
+            ],
+            "size_name": "",
+            "size_price": "730",
+            "default_flag": "1",
+            "menu_number": "15989"
+          }
+        ],
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "menu_flag": "1",
+        "id": "29594"
+      },
+      {
+        "name": "ニラともやしの豚生姜焼き定食",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/tei_shouga_t_1.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "set_menu": [
+              {
+                "name": "定食ライス大盛",
+                "reservation_unavailable_flag": "0",
+                "menu_number": "15710",
+                "image": "/matsuken_ch/menu/side_dai_200806.jpg",
+                "tax_rate": "8",
+                "id": "29591"
+              }
+            ],
+            "size_name": "",
+            "size_price": "730",
+            "default_flag": "1",
+            "menu_number": "15993"
+          }
+        ],
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "menu_flag": "1",
+        "id": "29595"
+      },
+      {
+        "name": "肉野菜炒め定食",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/tei_nikuyasai_itame_210221.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "set_menu": [
+              {
+                "name": "定食ライス大盛",
+                "reservation_unavailable_flag": "0",
+                "menu_number": "15710",
+                "image": "/matsuken_ch/menu/side_dai_200806.jpg",
+                "tax_rate": "8",
+                "id": "29591"
+              }
+            ],
+            "size_name": "",
+            "size_price": "730",
+            "default_flag": "1",
+            "menu_number": "15995"
+          }
+        ],
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "menu_flag": "1",
+        "id": "31035"
+      },
+      {
+        "unpublish_date": "2021-09-08 09:00:00",
+        "name": "定食トリオ",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/teishoku_torio.jpg",
+        "note": "回鍋肉・唐揚げ・肉野菜炒め",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "1500",
+            "default_flag": "1",
+            "menu_number": "15945"
+          }
+        ],
+        "menu_flag": "1",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "id": "35365",
+        "number_of_meals": "3"
+      },
+      {
+        "name": "定食ライス大盛",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/side_dai_200806.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "0",
+            "default_flag": "1",
+            "menu_number": "15710"
+          }
+        ],
+        "menu_flag": "0",
+        "id": "29591"
+      }
+    ]
+  },
+  {
+    "side_menu_flag": "0",
+    "category": "麺メニュー",
+    "menu_list": [
+      {
+        "name": "塩拉麺",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/men_ramen_syoyu_200618.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "480",
+            "default_flag": "1",
+            "menu_number": "15938"
+          }
+        ],
+        "menu_flag": "1",
+        "id": "35366"
+      },
+      {
+        "name": "醤油拉麺",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/men_ramen_syoyu_200618.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "480",
+            "default_flag": "1",
+            "menu_number": "15864"
+          }
+        ],
+        "publish_date": "2021-04-15 00:00:00",
+        "menu_flag": "1",
+        "id": "32131"
+      },
+      {
+        "name": "味玉醤油拉麺",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/men_ramen_ajitama_210113.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "580",
+            "default_flag": "1",
+            "menu_number": "15865"
+          }
+        ],
+        "publish_date": "2021-04-15 00:00:00",
+        "menu_flag": "1",
+        "id": "32132"
+      },
+      {
+        "store": "336",
+        "name": "チャーシュー麺",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/men_ramen_chashu_210909.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "690",
+            "default_flag": "1",
+            "menu_number": "15979"
+          }
+        ],
+        "menu_flag": "1",
+        "id": "35909"
+      },
+      {
+        "store": "335",
+        "name": "チャーシュー麺",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/men_ramen_chashu_210113.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "680",
+            "default_flag": "1",
+            "menu_number": "15866"
+          }
+        ],
+        "menu_flag": "1",
+        "id": "32133"
+      },
+      {
+        "store": "336",
+        "name": "特製醤油ラーメン",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/men_ramen_tokusei_210909.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "790",
+            "default_flag": "1",
+            "menu_number": "15982"
+          }
+        ],
+        "menu_flag": "1",
+        "id": "35910"
+      }
+    ]
+  },
+  {
+    "side_menu_flag": "0",
+    "category": "定番サイド",
+    "menu_list": [
+      {
+        "name": "春巻",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/side_harumaki_200423.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "270",
+            "default_flag": "1",
+            "menu_number": "15720"
+          }
+        ],
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "menu_flag": "1",
+        "id": "29604"
+      },
+      {
+        "name": "ポテトフライ",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/side_potatofry_200423.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "200",
+            "default_flag": "1",
+            "menu_number": "15721"
+          }
+        ],
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "menu_flag": "1",
+        "id": "29605"
+      },
+      {
+        "name": "唐揚げ３個",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/okazu_karaage_t_1.jpg",
+        "note": "画像は6個のイメージです",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "250",
+            "default_flag": "1",
+            "menu_number": "15726"
+          }
+        ],
+        "menu_flag": "1",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "id": "29606"
+      },
+      {
+        "name": "燒き餃子（5個）",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/side_gyoza_05_200423.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "240",
+            "default_flag": "1",
+            "menu_number": "15716"
+          }
+        ],
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "menu_flag": "1",
+        "id": "29607"
+      },
+      {
+        "name": "燒き餃子（10個）",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/side_gyoza_10_200423.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "470",
+            "default_flag": "1",
+            "menu_number": "15718"
+          }
+        ],
+        "menu_flag": "1",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "number_of_meals": "2",
+        "id": "29608"
+      },
+      {
+        "name": "トッピング味玉",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/topping_ajimata_200618.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "120",
+            "default_flag": "1",
+            "menu_number": "15700"
+          }
+        ],
+        "menu_flag": "1",
+        "id": "29609"
+      },
+      {
+        "store": "336",
+        "name": "トッピングチャーシュー",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuben-net/common/img/no_image.png",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "300",
+            "default_flag": "1",
+            "menu_number": "15985"
+          }
+        ],
+        "menu_flag": "1",
+        "id": "35911"
+      },
+      {
+        "unpublish_date": "2021-08-04 22:30:00",
+        "store": "335",
+        "name": "トッピングチャーシュー",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/topping_chashu_200618.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "220",
+            "default_flag": "1",
+            "menu_number": "15701"
+          }
+        ],
+        "menu_flag": "1",
+        "id": "29610"
+      }
+    ]
+  },
+  {
+    "side_menu_flag": "0",
+    "category": "おかず単品",
+    "menu_list": [
+      {
+        "name": "生姜豚皿＆唐揚げ（単品）",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/okazu_shougabuta_karaage_211013.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "520",
+            "default_flag": "1",
+            "menu_number": "16107"
+          }
+        ],
+        "menu_flag": "1",
+        "publish_date": "2021-10-14 10:00:00",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "id": "36737"
+      },
+      {
+        "name": "唐揚げ（単品）",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/okazu_karaage_210909.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "520",
+            "default_flag": "1",
+            "menu_number": "16027"
+          }
+        ],
+        "menu_flag": "1",
+        "publish_date": "2021-09-09 09:00:00",
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "id": "36292"
+      },
+      {
+        "name": "青椒肉絲（単品）",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/okazu_chinjao_rosu_210624.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "520",
+            "default_flag": "1",
+            "menu_number": "15932"
+          }
+        ],
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "menu_flag": "1",
+        "id": "34777"
+      },
+      {
+        "name": "回鍋肉（単品）",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/okazu_hoikoro_t.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "520",
+            "default_flag": "1",
+            "menu_number": "15711"
+          }
+        ],
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "menu_flag": "1",
+        "id": "29598"
+      },
+      {
+        "name": "レバニラ炒め（単品）",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/okazu_rebanira_t.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "520",
+            "default_flag": "1",
+            "menu_number": "15712"
+          }
+        ],
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "menu_flag": "1",
+        "id": "29600"
+      },
+      {
+        "name": "ニラともやしの豚生姜焼き（単品）",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/okazu_shouga_t.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "520",
+            "default_flag": "1",
+            "menu_number": "16003"
+          }
+        ],
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "menu_flag": "1",
+        "id": "29601"
+      },
+      {
+        "name": "肉野菜炒め（単品）",
+        "reservation_unavailable_flag": "0",
+        "image": "/matsuken_ch/menu/okazu_nikuyasai_itame_210221.jpg",
+        "size": [
+          {
+            "tax_rate": "8",
+            "size_name": "",
+            "size_price": "520",
+            "default_flag": "1",
+            "menu_number": "15715"
+          }
+        ],
+        "caption": "※当店ではピーナッツを含む食品を扱っており、複数の商品で使用しています。",
+        "menu_flag": "1",
+        "id": "31036"
+      }
+    ]
+  }
+]
